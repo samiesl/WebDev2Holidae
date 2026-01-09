@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all holiday packages"> 
+    <title>Browse Packages | Holidae </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" >🌴 Holidae</a>
+            </div>
+            <button class="menu-toggle" aria-label= "Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav> 
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html" style="background-color: #2980b9;"> Packages</a></li>
+                    <li><a href="package-detail.html">Featured Deal</a></li>
+                    <li><a href= "#contact"</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<main class="container">
+    <h1>Browse Holiday Package</h1>
+    <p>Filter by your preferences to find your perfect holiday</p>
+<!-- Filter Section-->
+    <section class="filter-section">
+        <div class="filter-group">
+            <label for="destination">Destination</label>
+            <select id="destination">
+                <option value="all"> All Destinations </option>
+                <option value="europe">Europe</option>
+                <option value="asia">Asia</option>
+                <option value="americas">Americas</option>
+                <option value="africa">Africa</option>
+            </select>
+        </div>
+        <div class="filter-group">
+                <label for="duration">Duration</label>
+                <select id="duration">
+                    <option value="all">Any Duration</option>
+                    <option value="short"> 1-7 days</option>
+                    <option value="medium"> 8-14 days</option>
+                    <option value="long">15+ days</option>
+        </select>
+        </div>
+            <div class="filter-group">
+                <label for="price">Max Price</label>
+                <select id="price">
+                    <option value="all">Any Price</option>
+                    <option value="500">Under £500</option>
+                    <option value="1000">Under £1000</option>
+                    <option value="2000">Under £2000</option>
+                </select>
+            </div>
+
+            <button id="filter-button" class="cta-button" style="padding: 0.5rem 1rem;"> Apply Filters</button>
+        </section> 
+    <!-- All Packages Grid-->
+
+        <div class="packages-grid" id="packages-container">
+            <!--Packages will be loaded here by JavaScript file-->
+            <!--Initial packages shown-->
+            <article class="package-card" data-dest="europe" data-dur="medium" data-price="899">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Greek Islands" class="package-image">
+                <div class="package-content">
+                    <h3> Greek Island Hopper </h3>
+                    <p> 7-day adventure exploring Santorini, Mykonos, and Crete.</p>
+                    <div class="price"> £899</div>
+                    <a href="package-detail.html?package=greek" class="book-button">View Details</a>
+                </div>
+            </article>
+
+            <article class="package-card" data-dest="asia" data-dur="medium" data-price="1299">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Bali Beach" class="package-image">
+                <div class="package-content">
+                    <h3> Bali Beach Escape</h3>
+                    <p>10-day tropical getway including flights and 4-star resort.</p>
+                    <div class="price">£1,299</div>
+                    <a href="Package-bali.html" class="book-button">View Details</a>               
+                </div>
+            </article>
+<article class="package-card" data-dest="europe" data-dur="short" data-price="1199">
+
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    alt="Swiss Alps mountains with snow" class="package-image">
+        <div class="package-content">
+            <h3>Swiss Alpine Adventure</h3>
+            <p>8-day ski holiday in the Swiss Alps with equipment rental. </p>
+            <div class="price"> £1,199</div>
+            <a href="Package-swiss.html" class="book-button">view Details</a>
+        </div>
+</article>
+
+    
+    <article class="package-card" data-dest="americas" data-dur="long" data-price="1599">
+
+    <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    alt="New Your City" class="package-image">
+        <div class="package-content">
+            <h3>New York City Break</h3>
+            <p>5-day city break including Broadway show tickets and hotel. </p>
+            <div class="price"> £1,599</div>
+            <a href="Package-NYC.html" class="book-button">view Details</a>
+        </div>
+</article>
+
+
+
+    <article class="package-card" data-dest="africa" data-dur="medium" data-price="1999">
+
+    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    alt="Safari" class="package-image">
+        <div class="package-content">
+            <h3>African Safari Adventure</h3>
+            <p>12-day safari experience with luxury tent accommodation. </p>
+            <div class="price"> £1,999</div>
+            <a href="Package-Africa.html" class="book-button">view Details</a>
+        </div>
+</article>
+
+    <article class="package-card" data-dest="asia" data-dur="short" data-price="799">
+
+    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    alt="Thailand" class="package-image">
+        <div class="package-content">
+            <h3>Thailand Beach Holiday</h3>
+            <p>9-day beach retreat including island hopping tours. </p>
+            <div class="price"> £799</div>
+            <a href="Package-Thailand.html" class="book-button">view Details</a>
+        </div>
+        </article>
+    </div>
+
+        <div id="no-results" class="hidden" style="text-align:center; padding: 3rem;">
+            <h3> No packages match your filters </h3>
+            <p> Try adjusting your search criteria</p>
+        </div>
+    </main> 
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Ready to Book? </h2>
+            <p> 📞 Call us at 08001234567 to speak with our travel experts</p>
+            <p style="margin-top: 2rem; font-size: 0.9rem;">
+                All images sourced from <a href="https://unplash.com" target="_blank">Unplash</a>
+            </p>
+            <p style="margin-top: 1rem;">&copy; 2025 Holidae Holiday Booking</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    </body>
+    </html> 
+
+
+
+
+
+
+  
+
+
+ 
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+           
+           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

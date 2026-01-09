@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Greek Island Hopper package details">
+    <title>Swiss Alpine Adventure | Holidae </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body> 
+    <header> 
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"> 🌴 Holidae</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav> 
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="package-detail.html" style="background-color:  #2980b9;"> Featured Deal</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <!-- Package Hero Image -->
+         <div class="package-hero" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+         </div>
+
+         <div class="package-info">
+            <!-- Package Details -->
+             <section> 
+                <h1> Swiss Alpine Adventure </h1>
+                <p style="font-size: 1.2rem; color: #e74c3c; font-weight: bold "> £1,199 per person</p>
+                <p style="margin: 1rem 0; font-size: 1.1rem;"> 
+                    <i class="fas fa-calender-alt"></i> 7 days |
+                    <i class="fas fa-users"></i> Flights & Hotels included |
+                    <i class="fas fa-star"></i> 4.8/5 rating 
+                </p>
+                <h2> Package Overview</h2>
+                <p> Experience the magic of Greece with our 7-day island hopping adventure. Visit three stunning islands, 
+                    each with its own unique charm and beauty. Perfect for couples, friends, and solo travlers looking for sun,
+                    sea, and culture.</p>
+<!-- Video/Audio-->
+                <div style="margin: 2rem 0;">
+                    <h3> Experience Greece</h3>
+                    <audio controls style="width: 100%; margin-top: 1rem;">
+                        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element. 
+                    </audio>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">
+                        Listen to traditional Greek music
+                    </p>
+                    </div>
+
+ <!-- Detailed Information-->
+                <div class="details-grid">
+                    <div class="detail-item"> 
+                        <h3><i class= "fas-fa-route"></i>Itinerary</h3>
+                        <ul style="margin-left: 1.5rem ;">
+                            <li> Day 1-2: Arrive in Santorini</li>
+                            <li> Day 3-4: Ferry to Mykonos</li>
+                            <li> Day 5-6: Explore Crete</li>
+                            <li> Day 7: Return Flight</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="details-item">
+                    
+                        <h3><i class= "fas-fa-check-circle"></i>Itinerary</h3>
+                        <ul style="margin-left: 1.5rem ;">
+                            <li> Return flight from UK</li>
+                            <li> 3-4 star hotel accommodation</li>
+                            <li> Inter-island ferry transfers</li>
+                            <li> Guided tours in each location</li>
+                            <li> Breakfast daily</li>
+                        </ul>
+                    </div>
+
+
+                    
+                    <div class="details-item">
+                    
+                        <h3><i class= "fas-fa-map-marker-alt"></i>Highlights</h3>
+                        <ul style="margin-left: 1.5rem ;">
+                            <li> Santorini sunset cruise</li>
+                            <li> 3-4 star hotel accommodation</li>
+                            <li> Mykonos windmills & beaches</li>
+                            <li> Crete historical sites</li>
+                            <li> Traditional Greek cooking class</li>
+                        </ul>
+                    </div>
+
+                    <h3><i class= "fas-fa-info-circle"></i>Important Info</h3>
+                        <ul style="margin-left: 1.5rem ;">
+                            <li> Departs monthly</li>
+                            <li> Group size: 12-20 people</li>
+                            <li> Suitable for all fitness levels</li>
+                            <li> Travel insure recommended</li>
+                        </ul>
+                    </div>
+                </section> 
+
+<!-- Booking Form-->    
+                <aside class="booking-form">
+                <h2> Book this package</h2>   
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="travel-date"></label>
+                        <input type="date" id="travel-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travelers"> Number of Travelers</label>
+                        <select id="travelers" required>
+                            <option value="1">1 Traveler</option>
+                             <option value="2">2 Travelers</option>
+                              <option value="3">3 Travelers</option>
+                             <option value="4">4Travelers</option>
+                              <option value="5+">1 Travelers</option>
+                        </select>
+                    </div>
+
+                     <div class="form-group">
+                        <label for="room-type"> Number of Travelers</label>
+                        <select id="room-type" required>
+                            <option value="double">Double room</option>
+                             <option value="twin">2 Twin room</option>
+                              <option value="single">Single room (+150)</option>
+                             <option value="suite">suite (+300)</option>
+                              select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="your@email.com" required> 
+                    </div>
+                     <div class="form-group">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" placeholder="07123456789" required> 
+                    </div>
+            
+                   
+
+                    <div style="margin-top: 2rem;">
+                        <p style="font-weight: bold; font-size:1.2rem;">
+                            Total Estimate: <span id="total price"> £1,798</span>
+                        </p>
+                        <p style="font-size: 0.9rem; color: #666;">
+                            *Final price confirmed after booking
+                        </p>
+                    </div>
+                    <button type="submit" class="cta-button" style="width: 100%; margin-top: 1rem;">
+                        <i class="fas-fa-lock"></i> Proceed to secure Booking
+                    </button>
+
+                    <p style="font-size:0.9rem; text-align: center; margin-top: 1rem;">
+                        <i class="fas fa-shield-alt"></i> Secure payment . 24/7 support
+                    </p>
+                </form>
+            </aside>
+        </div>
+
+        
+    <footer id="contact">
+        <div class="container">
+            <h2>Need help Booking? </h2>
+            <p> Our travel experts are here to help 7 days a week</p>
+             <p>📞 0800 123 4567 | 📧 greekislands@holidae.com</p>
+            <p style="margin-top: 2rem; font-size: 0.9rem;">
+                Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a> | 
+                Audio from <a href="https://www.soundhelix.com" target="_blank">SoundHelix</a>
+            </p>
+            <p style="margin-top: 1rem;">&copy; 2024 Holidae Holiday Booking</p>
+                        
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+   
+    </body>
+    </html> 
+
+    
+           
+            
+          
+      
+   
+
+
+
+
+
+
+
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    
+
+
+
+
+
+
+
+
+                
+
+
+                
+    
+
+          
+    
